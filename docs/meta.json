@@ -1,10 +1,10 @@
 {
-  "source": "https://download.microsoft.com/download/7/1/d/71d86715-5596-4529-9b13-da13a5de5b63/ServiceTags_Public_20261116.json",
-  "fetched_at": "2026-11-23T18:19:14+00:00",
-  "change_number": 427,
+  "source": "https://download.microsoft.com/download/7/1/d/71d86715-5596-4529-9b13-da13a5de5b63/ServiceTags_Public_20261123.json",
+  "fetched_at": "2026-11-30T19:23:13+00:00",
+  "change_number": 428,
   "counts": {
-    "ipv4_total": 49213,
-    "ipv6_total": 18293,
+    "ipv4_total": 49471,
+    "ipv6_total": 21339,
     "service_tags": 3398,
     "frontdoor_ipv4": 332,
     "storage_ipv4": 2111,
